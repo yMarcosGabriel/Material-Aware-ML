@@ -4,9 +4,7 @@ message: >-
   using the metadata below.
 type: software
 title: >-
-  RDRA-SHF-Inverse-Design: A Benchmark-First, Permittivity-Co-Optimized
-  Machine-Learning Pipeline for Rectangular Dielectric Resonator Antenna
-  Design at SHF Band
+  Material-Aware Inverse Design of Rectangular Dielectric Resonator Antennas Using Machine Learning
 authors:
   - family-names: Santos
     given-names: Marcos G. F.
