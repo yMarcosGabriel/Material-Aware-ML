@@ -1,4 +1,4 @@
-# RDRA-SHF-Inverse-Design
+# Material-Aware Inverse Design of Rectangular Dielectric Resonator Antennas Using Machine Learning
 
 Benchmark-first, permittivity-co-optimized machine-learning pipeline for the
 inverse design of Rectangular Dielectric Resonator Antennas (RDRAs) at
