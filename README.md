@@ -46,7 +46,7 @@ HFSS and reports the surrogate-vs-simulation error.
 ## Installation
 
 ```bash
-git clone https://github.com/SEU-USUARIO/rdra-shf-inverse-design.git
+git clone https://github.com/yMarcosGabriel/Material-Aware-ML.git
 cd rdra-shf-inverse-design
 pip install -r requirements.txt
 ```
