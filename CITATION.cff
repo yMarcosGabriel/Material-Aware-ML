@@ -8,13 +8,13 @@ title: >-
   Machine-Learning Pipeline for Rectangular Dielectric Resonator Antenna
   Design at SHF Band
 authors:
-  - family-names: Santos
+  - family-names: F. dos Santos
     given-names: Marcos Gabriel
     affiliation: >-
       Graduate Program in Electrical Engineering, Universidade Federal do
       Pará (UFPA), Belém, PA, Brazil
-    orcid: "https://orcid.org/0000-0000-0000-0000"
-repository-code: "https://github.com/SEU-USUARIO/rdra-shf-inverse-design"
+    orcid: "https://orcid.org/0000-0003-1726-4283"
+repository-code: "https://github.com/yMarcosGabriel/rdra-shf-inverse-design"
 license: MIT
 version: 1.0.0
 date-released: "2026-08-14"
