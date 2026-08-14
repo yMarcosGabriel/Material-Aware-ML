@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the accompanying datasets, please cite it
+  using the metadata below.
+type: software
+title: >-
+  RDRA-SHF-Inverse-Design: A Benchmark-First, Permittivity-Co-Optimized
+  Machine-Learning Pipeline for Rectangular Dielectric Resonator Antenna
+  Design at SHF Band
+authors:
+  - family-names: Santos
+    given-names: Marcos Gabriel
+    affiliation: >-
+      Graduate Program in Electrical Engineering, Universidade Federal do
+      Pará (UFPA), Belém, PA, Brazil
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/SEU-USUARIO/rdra-shf-inverse-design"
+license: MIT
+version: 1.0.0
+date-released: "2026-08-14"
+keywords:
+  - dielectric resonator antenna
+  - surrogate modelling
+  - inverse design
+  - machine learning
+  - differential evolution
+  - composite materials
+
+# ---------------------------------------------------------------------------
+# NOTA: o artigo associado a este pipeline ainda está em processo de
+# submissão/revisão e por isso ainda não possui um DOI. Assim que o artigo
+# for aceito, adicione aqui um bloco `preferred-citation:` (tipo `article`)
+# com os dados completos e o DOI da revista, e publique uma nova release no
+# GitHub para o Zenodo gerar uma nova versão arquivada. O "Concept DOI" do
+# Zenodo (o identificador que agrupa todas as versões) permanece o mesmo,
+# então nenhuma citação já feita a este repositório é invalidada.
+# ---------------------------------------------------------------------------

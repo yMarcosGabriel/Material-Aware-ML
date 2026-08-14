@@ -1,0 +1,13 @@
+# Núcleo do pipeline (Partes 3 e 4: benchmark de modelos, treinamento
+# multi-output e inverse design). Não requer HFSS instalado.
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+scipy>=1.10
+matplotlib>=3.6
+
+# Necessário apenas para as Partes 2 e 5 (simulação e validação no HFSS).
+# Requer uma instalação local do ANSYS Electronics Desktop com licença
+# válida; não incluído/necessário para reproduzir o benchmark de modelos
+# ou o inverse design a partir dos dados já fornecidos em data/.
+# pyaedt>=0.8

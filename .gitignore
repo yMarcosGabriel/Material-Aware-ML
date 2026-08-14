@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# Saídas de execução (regeneradas ao rodar o pipeline)
+outputs/
+*.log
+
+# Projeto HFSS (proprietário / não distribuído neste repositório)
+*.aedt
+*.aedtresults/
+*.lock
+hfss_project/
+
+# CSVs temporários exportados pelo HFSS em runtime
+s11_temp.csv
+z11_temp.csv
+s11_validacao.csv
+z11_validacao.csv
+controle_simuladas.csv
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
